@@ -21,6 +21,10 @@ export default function AdminLayout() {
             path: "/admin/incidents",
         },
         {
+            name: "AI Chatbot",
+            path: "/admin/chatbot",
+        },
+        {
             name: "Rescue Management",
             path: "/admin/rescue-management",
         },
