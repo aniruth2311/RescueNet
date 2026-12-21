@@ -1,0 +1,3 @@
+"""
+RescueNet AI Utilities Package
+"""

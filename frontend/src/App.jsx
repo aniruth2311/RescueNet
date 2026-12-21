@@ -32,9 +32,13 @@ import RescueDashboardPage from "./pages/rescue/RescueDashboardPage";
 // Rescue Management
 import RescueManagementPage from "./pages/admin/RescueManagementPage";
 import ResourceShelterManagementPage from "./pages/admin/ResourceShelterManagementPage";
+
 // Incident Details
 import IncidentDetailsPage from "./pages/IncidentDetailsPage";
 import DisasterMapPage from "./pages/admin/DisasterMapPage";
+
+// AI Chatbot
+import ChatbotPage from "./pages/chatbot/ChatbotPage";
 
 // ==========================================
 // 404 PAGE
@@ -105,6 +109,12 @@ function App() {
               }
             />
 
+            {/* User AI Chatbot */}
+            <Route
+              path="/user/chatbot"
+              element={<ChatbotPage />}
+            />
+
             <Route
               path="/user/incidents"
               element={<IncidentsPage />}
@@ -132,6 +142,12 @@ function App() {
               <Route
                 path="/admin/dashboard"
                 element={<AdminDashboard />}
+              />
+
+              {/* Admin AI Chatbot */}
+              <Route
+                path="/admin/chatbot"
+                element={<ChatbotPage />}
               />
 
               <Route

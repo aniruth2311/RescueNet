@@ -9,6 +9,7 @@ from app.database import engine, test_database_connection, SessionLocal
 from app import models
 from app.incident_routes import router as incident_router
 from app.rescue_routes import router as rescue_router
+from app.ai.routes import router as ai_router
 
 # ==================================================
 # FASTAPI APPLICATION
@@ -45,6 +46,7 @@ app.add_middleware(
 app.include_router(auth_router)
 app.include_router(incident_router)
 app.include_router(rescue_router)
+app.include_router(ai_router)
 
 # ==================================================
 # HOME ENDPOINT
@@ -213,6 +215,10 @@ def api_info():
             "/db-stats",
             "/db-tables",
             "/api-info",
+            "/ai/health",
+            "/ai/classify-incident",
+            "/ai/predict-severity",
+            "/ai/predict-risk",
             "/docs",
             "/redoc"
         ]

@@ -1,0 +1,196 @@
+
+{
+  "knowledge_base_name": "RescueNet Disaster Safety Knowledge Base",
+  "version": "1.0.0",
+  "data_type": "General educational guidance",
+  "synthetic_data": false,
+  "disclaimer": "This knowledge base provides general safety education. It is not a substitute for official emergency instructions, trained rescue personnel or professional medical advice.",
+  "disasters": [
+    {
+      "id": "FLOOD",
+      "name": "Flood",
+      "description": "Flooding occurs when water overflows onto normally dry land due to heavy rainfall, overflowing rivers, storm surges or drainage failures.",
+      "preparedness": [
+        "Monitor official weather forecasts and flood warnings.",
+        "Prepare an emergency kit containing drinking water, food, medicines and a flashlight.",
+        "Keep important documents in waterproof storage.",
+        "Know the local evacuation routes and safe elevated locations."
+      ],
+      "safety_during_disaster": [
+        "Move to higher ground when flooding threatens your area.",
+        "Follow evacuation instructions issued by local authorities.",
+        "Never walk, swim or drive through floodwater.",
+        "Stay away from electrical equipment and fallen power lines in flooded areas.",
+        "Keep children and vulnerable people away from floodwater."
+      ],
+      "recovery": [
+        "Return only when authorities declare the area safe.",
+        "Avoid entering buildings with structural damage.",
+        "Do not consume food or drinking water contaminated by floodwater.",
+        "Use appropriate protective equipment during cleanup."
+      ]
+    },
+    {
+      "id": "EARTHQUAKE",
+      "name": "Earthquake",
+      "description": "An earthquake is the sudden shaking of the Earth's surface caused by movement along geological faults.",
+      "preparedness": [
+        "Secure heavy furniture and objects that could fall.",
+        "Identify safe places under sturdy furniture and away from windows.",
+        "Prepare an emergency kit.",
+        "Learn basic Drop, Cover and Hold On procedures."
+      ],
+      "safety_during_disaster": [
+        "Drop to your hands and knees.",
+        "Cover your head and neck under sturdy furniture when possible.",
+        "Hold on until the shaking stops.",
+        "Stay away from windows and objects that may fall.",
+        "If outdoors, move away from buildings, trees and power lines.",
+        "Do not use elevators during or immediately after shaking."
+      ],
+      "recovery": [
+        "Expect aftershocks and remain prepared.",
+        "Check for injuries and request professional medical help when needed.",
+        "Avoid damaged buildings and report hazards.",
+        "Follow official instructions before returning indoors."
+      ]
+    },
+    {
+      "id": "CYCLONE",
+      "name": "Cyclone",
+      "description": "A cyclone is an intense rotating storm system that can produce destructive winds, heavy rainfall, storm surges and coastal flooding.",
+      "preparedness": [
+        "Monitor official cyclone warnings.",
+        "Secure loose outdoor objects.",
+        "Prepare drinking water, food, medicines and emergency supplies.",
+        "Know the nearest designated cyclone shelter."
+      ],
+      "safety_during_disaster": [
+        "Remain indoors in a strong, secure building.",
+        "Stay away from windows and glass doors.",
+        "Follow evacuation instructions from authorities.",
+        "Avoid coastal areas and storm-surge zones.",
+        "Do not go outside during a temporary calm or apparent lull."
+      ],
+      "recovery": [
+        "Wait for official clearance before going outside.",
+        "Avoid fallen power lines and damaged structures.",
+        "Use safe drinking water.",
+        "Report major hazards to local authorities."
+      ]
+    },
+    {
+      "id": "LANDSLIDE",
+      "name": "Landslide",
+      "description": "A landslide is the movement of rock, soil or debris down a slope, often triggered by heavy rainfall, erosion or earthquakes.",
+      "preparedness": [
+        "Monitor warnings in landslide-prone locations.",
+        "Watch for cracks in the ground, tilted trees and unusual water flow.",
+        "Identify evacuation routes away from unstable slopes.",
+        "Avoid building or staying in known high-risk slope areas."
+      ],
+      "safety_during_disaster": [
+        "Move away from the path of moving debris if it is safe to do so.",
+        "Follow evacuation instructions immediately.",
+        "Avoid crossing active landslide zones.",
+        "Stay away from river valleys and slopes threatened by debris flow."
+      ],
+      "recovery": [
+        "Do not enter affected areas until authorities declare them safe.",
+        "Watch for additional slope movement.",
+        "Report damaged roads and infrastructure.",
+        "Seek trained rescue assistance if someone is trapped."
+      ]
+    },
+    {
+      "id": "WILDFIRE",
+      "name": "Wildfire",
+      "description": "A wildfire is an uncontrolled fire spreading through vegetation, forests or grasslands.",
+      "preparedness": [
+        "Monitor official fire warnings.",
+        "Keep evacuation routes accessible.",
+        "Prepare essential medicines, water and emergency supplies.",
+        "Follow local evacuation guidance."
+      ],
+      "safety_during_disaster": [
+        "Evacuate when instructed by authorities.",
+        "Move away from advancing fire and smoke.",
+        "Avoid areas with poor visibility.",
+        "Stay indoors with windows closed only when authorities advise sheltering and evacuation is not required.",
+        "Do not attempt to fight a large or rapidly spreading wildfire yourself."
+      ],
+      "recovery": [
+        "Return only after official clearance.",
+        "Avoid unstable burned trees and damaged structures.",
+        "Be cautious of hot ash and hidden embers.",
+        "Follow official air-quality and health guidance."
+      ]
+    },
+    {
+      "id": "BUILDING_COLLAPSE",
+      "name": "Building Collapse",
+      "description": "A building collapse occurs when a structure or part of a structure fails and falls, potentially trapping or injuring people.",
+      "preparedness": [
+        "Report visible structural damage to appropriate authorities.",
+        "Follow building evacuation and safety procedures.",
+        "Keep emergency contact information accessible.",
+        "Avoid entering buildings declared unsafe."
+      ],
+      "safety_during_disaster": [
+        "Move away from a collapsing structure if a safe escape route exists.",
+        "Avoid unstable walls, debris and damaged floors.",
+        "Contact emergency services.",
+        "Do not enter rubble or attempt unsafe rescue operations.",
+        "If trapped, conserve energy and signal for trained rescuers when possible."
+      ],
+      "recovery": [
+        "Allow trained rescue teams to manage search and rescue.",
+        "Do not re-enter damaged structures without official clearance.",
+        "Seek medical assessment for injuries.",
+        "Report secondary hazards such as gas leaks and exposed electrical wiring."
+      ]
+    },
+    {
+      "id": "INDUSTRIAL_ACCIDENT",
+      "name": "Industrial Accident",
+      "description": "An industrial accident is an incident in a workplace or industrial facility involving hazards such as chemical releases, explosions, fires or equipment failures.",
+      "preparedness": [
+        "Understand workplace emergency procedures.",
+        "Know designated evacuation assembly points.",
+        "Identify emergency exits and safety equipment.",
+        "Follow official hazardous-material handling training."
+      ],
+      "safety_during_disaster": [
+        "Move away from the affected area.",
+        "Follow facility evacuation and shelter instructions.",
+        "Avoid touching unknown chemicals or spilled materials.",
+        "Do not enter a suspected hazardous-material area without proper training and protective equipment.",
+        "Contact trained emergency response personnel."
+      ],
+      "recovery": [
+        "Re-enter facilities only after official clearance.",
+        "Follow hazardous-material decontamination instructions.",
+        "Seek medical assessment after possible exposure.",
+        "Report continuing hazards to facility management and authorities."
+      ]
+    }
+  ],
+  "general_emergency_guidance": [
+    {
+      "topic": "Emergency contact",
+      "response": "If someone faces immediate danger, contact the appropriate local emergency services. In India, the integrated emergency response number is 112."
+    },
+    {
+      "topic": "Medical emergency",
+      "response": "Seek professional medical assistance immediately. The chatbot cannot diagnose injuries or replace emergency medical care."
+    },
+    {
+      "topic": "Evacuation",
+      "response": "Follow official evacuation instructions, use designated routes and avoid entering hazardous areas."
+    },
+    {
+      "topic": "Unverified information",
+      "response": "Verify emergency warnings and instructions through official government or emergency-management sources."
+    }
+  ]
+}
